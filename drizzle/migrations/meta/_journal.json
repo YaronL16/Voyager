@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790077449151,
+      "tag": "0000_personal_expenses_budgets_cash",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790083350498,
+      "tag": "0001_add_charged_currency_to_cash_withdrawals",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790089458877,
+      "tag": "0002_allow_fees_insurance_category",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1790848172367,
+      "tag": "0003_add_simplify_debts_and_settlement_note",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1793317179035,
+      "tag": "0004_notifications",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796251726040,
+      "tag": "0005_expense_webhook_tokens",
+      "breakpoints": true
+    }
+  ]
+}

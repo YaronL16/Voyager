@@ -1,0 +1,2 @@
+ALTER TABLE public.expenses DROP CONSTRAINT IF EXISTS expenses_category_check;
+ALTER TABLE public.expenses ADD CONSTRAINT expenses_category_check CHECK (category = ANY (ARRAY['Food & Dining'::text, 'Transport'::text, 'Lodging'::text, 'Activities'::text, 'Shopping'::text, 'Groceries'::text, 'Fees & Insurance'::text, 'Other'::text]));

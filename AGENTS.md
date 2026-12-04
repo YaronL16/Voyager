@@ -1,0 +1,4 @@
+- Keep the site-wide appearance preference in a root React provider, persist explicit choices locally, and apply the `.dark` class to the document element so public and signed-in pages share one theme.
+- Offline support uses vite-plugin-pwa (generateSW, /sw.js) registered only from src/lib/voyager/pwa.ts, which refuses dev/iframe/localhost contexts; why: service workers must not cache local development servers or embedded previews.
+- The voyage snapshot is mirrored to localStorage ("voyager_snapshot_cache", cleared on sign-out) and the auth guard trusts the local session when offline; why: the app must open with no connection.
+- Phone automation posts to /api/public/expense with a per-user `vgr_` key stored only as a SHA-256 hash in `webhook_tokens`; why: the endpoint is public, so the key is the only caller check and must never be readable back.
